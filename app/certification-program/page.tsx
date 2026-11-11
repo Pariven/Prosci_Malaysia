@@ -195,108 +195,6 @@ const credits = [
 
 const upcomingDates = [
   {
-    date: "12 - 14 Jan 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "24 - 26 Feb 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "9 - 11 Mar 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "20 - 22 April 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "27 - 29 April 2026",
-    focus: "VILT",
-    mode: "Online | English",
-    registerUrl: "",
-  },
-  {
-    date: "18 - 20 May 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "25 - 27 May 2026",
-    focus: "VILT",
-    mode: "Online | English",
-    registerUrl: "",
-  },
-  {
-    date: "22 - 24 June 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "8 - 10 June 2026",
-    focus: "VILT",
-    mode: "Online | English",
-    registerUrl: "",
-  },
-  {
-    date: "13 - 15 July 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "20 - 22 July 2026",
-    focus: "VILT",
-    mode: "Online | English",
-    registerUrl: "",
-  },
-  {
-    date: "10 - 12 Aug 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "17 - 19 Aug 2026",
-    focus: "VILT",
-    mode: "Online | English",
-    registerUrl: "",
-  },
-  {
-    date: "21 - 23 Sept 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "7 - 9 Sept 2026",
-    focus: "VILT",
-    mode: "Online | English",
-    registerUrl: "",
-  },
-  {
-    date: "12 - 14 Oct 2026",
-    focus: "Face to Face",
-    mode: "Kuala Lumpur | English",
-    registerUrl: "",
-  },
-  {
-    date: "19 - 21 Oct 2026",
-    focus: "VILT",
-    mode: "Online | English",
-    registerUrl: "",
-  },
-  {
     date: "16 - 18 Nov 2026",
     focus: "Face to Face",
     mode: "Kuala Lumpur | English",
@@ -323,6 +221,48 @@ const upcomingDates = [
     mode: "Online | English",
     registerUrl:
       "https://forms.proscimalaysia.com/Kpintar/form/PROSCIChangeManagementCertificationProgram14/formperma/6o5YVRvrZEm1ma4r3YwVhWSJ7H8JP0zXSIkR4Mtbe_s",
+  },
+  {
+    date: "18 - 20 Jan 2027",
+    focus: "Face to Face",
+    mode: "Kuala Lumpur | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/RegistrationForm/formperma/LHwZYkL0CfBZIMSeyS2Tro6NdwAVRAHkATWfut65iPA",
+  },
+  {
+    date: "15 - 17 Feb 2027",
+    focus: "Face to Face",
+    mode: "Kuala Lumpur | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram15/formperma/bHV6Po3kP0O3zaW8zzBaS3gS5jpabK9lLr2soDwUAhY",
+  },
+  {
+    date: "29 - 31 Mar 2027",
+    focus: "Face to Face",
+    mode: "Kuala Lumpur | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram16/formperma/RCu7GaDBuQl-6_53kxlIfbv2nqfFuOuMp-4wn1cEY34",
+  },
+  {
+    date: "12 - 14 Apr 2027",
+    focus: "Face to Face",
+    mode: "Kuala Lumpur | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram17/formperma/PEc3kL9Rch43zQR152gsCJCL7PRNIcrzIg04ImH-o5w",
+  },
+  {
+    date: "10 - 12 May 2027",
+    focus: "Face to Face",
+    mode: "Kuala Lumpur | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram18/formperma/R4UaPZLxCjGWYD3uzM_FsQ4ZDKUktHlODe-jydQ7X0M",
+  },
+  {
+    date: "14 - 16 Jun 2027",
+    focus: "Face to Face",
+    mode: "Kuala Lumpur | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram19/formperma/rkwf5ybfo0WDbxv9Cl3v6o8PwpX2qCVhI3jr697pX9E",
   },
 ]
 
