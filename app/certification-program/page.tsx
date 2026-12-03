@@ -264,6 +264,48 @@ const upcomingDates = [
     registerUrl:
       "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram19/formperma/rkwf5ybfo0WDbxv9Cl3v6o8PwpX2qCVhI3jr697pX9E",
   },
+  {
+    date: "11 - 13 Jan 2027",
+    focus: "VILT",
+    mode: "Online | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram20/formperma/PKWvBm8eG60vh5ekxO4nko8om06xGHpV7Dobfjy8oUE",
+  },
+  {
+    date: "2 - 4 Feb 2027",
+    focus: "VILT",
+    mode: "Online | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram21/formperma/Zi0gN5I7q3xh9PrIBl_1OsthSS4g0B3l0B4juSqBMno",
+  },
+  {
+    date: "15 - 17 Mar 2027",
+    focus: "VILT",
+    mode: "Online | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram22/formperma/jlkeebBZIlKvHI4gt4Ib4HGk3EDc7bJfKPN9ROk_-Bg",
+  },
+  {
+    date: "19 - 21 Apr 2027",
+    focus: "VILT",
+    mode: "Online | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram23/formperma/mzScde3eG9tUfjXwNwK2TEtEMXvAcSGQUBKcIDFfNhE",
+  },
+  {
+    date: "3 - 5 May 2027",
+    focus: "VILT",
+    mode: "Online | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram24/formperma/u6T79ynxxjdZ2tn3jxkIMCnu0Lt_vrp9I0BcOCvKzEE",
+  },
+  {
+    date: "28 - 30 Jun 2027",
+    focus: "VILT",
+    mode: "Online | English",
+    registerUrl:
+      "https://forms.changemanagement.my/Kpintar/form/PROSCIChangeManagementCertificationProgram25/formperma/cywLlFQuR4H9BpyNV0JCslfKToYfafIilKnPU-8qMjg",
+  },
 ]
 
 const successStories = [
